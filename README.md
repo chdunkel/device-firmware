@@ -11,6 +11,7 @@ Base URL: `https://raw.githubusercontent.com/chdunkel/device-firmware/main/`
 
 | board | kind | version | size | published as |
 | --- | --- | --- | ---: | --- |
+| obdbrain | app | 0.1.252 | 2.0 MB | `obdbrain/app-0.1.252-647392e0.bin` |
 | ws43v3 | radio | 3.1.0 | 1.4 MB | `ws43v3/radio-3.1.0.bin` |
 | ws43 | radio | 3.1.0 | 1.4 MB | `ws43/radio-3.1.0.bin` |
 | ws43v3 | app | 0.9.47 | 4.3 MB | `ws43v3/app-0.9.47-ea62e0f5.bin` |
@@ -32,7 +33,6 @@ Base URL: `https://raw.githubusercontent.com/chdunkel/device-firmware/main/`
 | ws43v3 | app | 0.9.44 | 4.2 MB | `ws43v3/app-0.9.44-06d04464.bin` |
 | obdbrain | app | 0.1.230 | 2.0 MB | `obdbrain/app-0.1.230-0774d249.bin` |
 | obdbrain | app | 0.1.229 | 2.0 MB | `obdbrain/app-0.1.229-b531f797.bin` |
-| obdbrain | app | 0.1.228 | 2.0 MB | `obdbrain/app-0.1.228-d306be9b.bin` |
 | kw906 | app | 0.1.220 | 1.7 MB | `kw906/app-0.1.220-07f53f5b.bin` |
 | kw906 | app | 0.1.219 | 1.7 MB | `kw906/app-0.1.219-80ff0fab.bin` |
 | ws43v3 | radio | 3.0.6 | 1.4 MB | `ws43v3/radio-3.0.6.bin` |
@@ -133,6 +133,8 @@ gigabyte within a year and make it painful to clone.
 
 | id | hardware |
 | --- | --- |
+| `kw906` | KW906 OBD tap, Seeed XIAO ESP32C6 (OBD2_Adapter/firmware/sniffer) |
+| `obdbrain` | S31 OBD board, the brain (OBD2_Adapter/firmware/sniffer, sdkconfig.brain.defaults) |
+| `obdc6` | C6 OBD board, ESP32-C6-MINI-1-H8 (OBD2_Adapter/firmware/sniffer, sdkconfig.c6.defaults) |
 | `ws35` | Waveshare ESP32-S3-Touch-LCD-3.5B |
-| `ws43` | Waveshare ESP32-P4-WIFI6-Touch-LCD-4.3, ESP32-P4 silicon v1.x |
-| `ws43v3` | Waveshare ESP32-P4-WIFI6-Touch-LCD-4.3, ESP32-P4 silicon v3.x |
+| `ws43` | Waveshare ESP32-P4-WIFI6-Touch-LCD-4.3 |
